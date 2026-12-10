@@ -1,0 +1,1 @@
+[{"currency":"USD","name":"Example Wireless Headphones","selector":".product-price","target_price":49.99,"url":"https://example.com/products/wireless-headphones"},{"currency":"USD","name":"Example Mechanical Keyboard","regex":"data-price=\"([0-9]+\\.[0-9]{2})\"","target_price":79.0,"url":"https://example.com/products/mechanical-keyboard"}]

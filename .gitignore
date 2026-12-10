@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Price history / logs — real tracking data, not source code
+data/*
+!data/.gitkeep
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
